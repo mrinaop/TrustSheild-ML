@@ -1,0 +1,64 @@
+h2{
+    margin-top: 80px;
+}
+
+form{
+    /* align-items: center; */
+    display: flex;
+    display: block;
+    margin: 30px 540px;
+
+}
+
+form input{
+    display: block;
+    margin-bottom: 25px;
+    max-width: 300px;
+    
+}
+
+form button{
+    margin-left: 95px;
+    background-color: lightgoldenrodyellow;
+    font-size: 18px;
+    color: darkblue;
+    font-weight: 500;
+    border: 1px solid darkblue;
+    background-color: transparent;
+    border-radius: 4px;
+}
+
+button:hover{
+    background-color: #572649;
+    color:aliceblue;
+}
+
+.input-box{
+    font-size: 20px;
+   padding: 7px;
+   /* width: 550px; */
+   border: 2px solid lightcoral;
+   background-color: transparent;
+   border-radius: 4px;
+   outline: none;
+   box-sizing: border-box;
+   transition: 0.3s;
+
+   
+}
+
+input:focus{
+    border: lightblue;
+    box-shadow: 0 0 8px 0 lightblue;
+}
+
+#news_url_output{
+    /* text-decoration: none; */
+    border: 1px dotted red;
+    border-radius: 10px;
+    background-color: #dddddd;
+    outline: none;
+    display: flex;
+    align-items: center;
+    margin-left: 0px;
+}

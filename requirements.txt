@@ -1,0 +1,13 @@
+   Flask==3.0.3
+   pandas==2.2.2
+   numpy==1.26.4
+   scikit-learn==1.2.2
+   scipy==1.13.0
+   joblib==1.4.2
+   regex==2024.5.15
+   tldextract==5.1.2
+   beautifulsoup4==4.12.3
+   python-whois==0.9.4
+   newspaper3k==0.2.8
+   lxml-html-clean==0.1.1
+   nltk==3.8.1

@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>News Detection</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="news.css" />
+    <link rel="stylesheet" type = "text/css" href="{{url_for('static',filename='styles/style.css')}}" >
+    <link rel="stylesheet" type = "text/css" href="{{url_for('static',filename='styles/news.css')}}" >
+  </head>
+  <body>
+    <div class="header">
+      <h1>TrustShield</h1>
+
+      <nav>
+        <a href="{{url_for('home')}}">Home</a>
+        <a href="#">About</a>
+        <a href="#">Services</a>      
+        <a href="#">Portefolio</a>
+        <a href="#">Contact</a>
+        <div class="animation start-home"></div>
+      </nav>
+      <p style="color: darkblue; font-size: 35px">News Detection</p>
+      <h2>
+        This is a very helpful tool to detect whether the importand data like
+        credit card is safe or not, whether the particular website is good or
+        not, particular mail is a spam or a legitimate and finally it can also
+        detect the news is real or fake.
+      </h2>
+    </div>
+    <p>Please enter your news:</p>
+    <form action="{{url_for('predict')}}" method="post" >
+        <p id="temp" style="color: black;" ></p>
+      <input
+       style="margin-left: 70px ;"
+        type="url"
+        id="news_url"
+        class="input-box"
+        size="100"
+        name="message"
+        placeholder="Please put your news"/>
+      <button style="margin-left: 180px;" id="news_btn" type="submit">Submit</button>
+
+                   <!-- {% if prediction == [1] %} -->
+                     <!-- <h3>Real</h3> -->
+                     <script>
+                       news_btn.addEventListener("click", news_real);
+                     </script>
+                   <!-- {% elif prediction == [0] %} -->
+                     <!-- <h3>Fake</h3> -->
+
+                     <script>
+                       news_btn.addEventListener("click", news_fake);
+                     </script>
+                     
+                      <!-- {% else %} -->
+                  <!-- <p>not prediction</p> -->
+                   <!-- {% endif %} -->
+                   {% if result1 == 1 %}
+                   <!-- <script>
+                    result_true()
+                    
+                   </script> -->
+                       <p>The News is <strong>Real</strong></p>
+                  {% elif result1 == 0 %}
+                       <p>The news is <strong>Fake</strong> </p>
+                
+                  
+                   
+                   {% else %}
+                   <!-- <script>
+                     result_false()
+                   </script> -->
+                   <!-- <p>The news is fake</p> -->
+                   <p>{{ result1 }}</p>
+                   
+
+                   {% endif %}
+                   
+                   {% if summary %}
+                   <h2>Article Summary</h2>
+                   <p>{{ summary }}</p>
+                   {% endif %}
+
+                   
+
+                  <!-- <p id="result"></p> -->
+
+                   
+      <!-- <textarea name="" id="news_url_output" cols="70" rows="3"></textarea> -->
+      
+    </form>
+    <p id="temp" ></p>
+
+    <script>
+      const news_url = document.getElementById("news_url");
+      const news_btn = document.getElementById("news_btn");
+    //   const news_output = document.getElementById("news_output");
+      const temp = document.getElementById("temp");
+
+      // function news_result() {
+      //   // if(% prediction %)
+      //   temp.innerHTML = "The news is Real";
+      // }
+     
+    // news_btn.addEventListener("click", news_result);
+
+
+    const result = document.getElementById("result")
+    function result_true(){
+      result.innerHTML = "The news is Real"
+    }
+
+    function result_false(){
+      result.innerHTML = "The news is Fake"
+    }
+    </script>
+  </body>
+</html>
+<!-- Tridib khute -->

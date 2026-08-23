@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Web Phishing Detection</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
+      crossorigin="anonymous"
+    />
+    <link rel="stylesheet" type = "text/css" href="{{url_for('static',filename='styles/style.css')}}" >
+    <style>
+      #email_heading {
+        margin-top: 22px;
+        color: darkblue;
+      }
+    </style>
+  </head>
+  <body style="background-color: #fed6da">
+    <div class="header">
+      <h1 style="color: darkblue">TrustShield</h1>
+
+      <nav>
+        <a href="{{url_for('home')}}">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="#">Portefolio</a>
+        <a href="contact.html">Contact</a>
+        <div class="animation start-home"></div>
+      </nav>
+      <h1 id="email_heading">Website spam Detection</h1>
+      <h2 style="font-size: 20px;" >
+        This is a very helpful tool to detect whether the importand data like
+        credit card is safe or not, whether the particular website is good or
+        not, particular mail is a spam or a legitimate and finally it can also
+        detect the news is real or fake.
+      </h2>
+
+      <div class="container">
+        <form action="{{url_for('web_phishing')}}" method='post'>
+          <div class="w-50 mb-3" style="margin-left: 285px">
+            <label
+            style="margin-left: 340px;"
+            for="exampleInputEmail1"
+              style="margin-left: 250px"
+              class="form-label"
+
+            >
+              <strong>URL</strong>
+            </label>
+            <input
+            style="margin-left: 40px;"
+              type="url"
+              class="form-control"
+              id="web_url"
+              placeholder="put your url here"
+              name="URL"
+              
+              
+            />
+            <!-- <div id="emailHelp" class="form-text">We'll never share your email with anyone else.</div> -->
+          </div>
+
+          <button type="submit" id="web_btn" class="btn btn-dark" style="margin-left: 600px">
+            Submit
+          </button>
+          <p id="output_url" ></p>
+        </form>
+      </div>
+    </div>
+
+<script>
+const web_url1 = document.getElementById('web_url');
+const web_btn = document.getElementById('web_btn');
+const output_url1 = document.getElementById('output_url');
+
+function fun1(){
+  output_url1.innerHTML =  "your url is " + web_url1.value;
+}
+
+web_btn.addEventListener('click',fun1)
+
+
+</script>
+{% if label == -1 %}
+<p>  You are safe!
+  <strong> It's a legitimate Website.</strong></p>
+  {% elif label == 1 %}
+  <p>Don't share your personal data!
+    <strong> It's look like phishing Website.</strong></p>
+  {% else %}
+{% endif %}
+
+  </body>
+</html>
+<!-- Tridib khute -->

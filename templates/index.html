@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>TrustShield</title>
+    <link rel="stylesheet" type = "text/css" href="{{url_for('static',filename='styles/style.css')}}" >
+</head>
+<body>
+    <div class="header">
+        <h1>TrustShield</h1>
+
+<nav>
+	<a href="{{url_for('home')}}">Home</a>
+	<a href="{{url_for('about')}}">About</a>
+	<a href="#">Services</a>
+	<a href="#">Portefolio</a>
+	<a href="{{url_for('contact')}}">Contact</a>
+	<div class="animation start-home"></div>
+</nav>
+<h2>
+    This is a very helpful tool to detect whether the importand data like credit card is safe or not, whether the particular website is good or not, particular mail is a spam or a legitimate and finally it can also detect the news is real or fake.
+</h2>
+
+    </div>
+
+
+
+    
+    <div class="main">
+        <div class="first_2">
+            <a href="{{url_for('news')}}">News Detection</a>
+            <a style="padding-right: 65px;padding-left: 65px;" href="{{url_for('credit2')}}">Credit Card</a>
+          </div>
+        <div class="last_2">
+            <a href="{{url_for('email')}}">Email Detection</a>
+	        <a href="{{url_for('web')}}">Website Detection</a>
+        </div>
+    </div>
+    <div class="footer"></div>
+</body>
+</html>
+<!-- Tridib khute -->

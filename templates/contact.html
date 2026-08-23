@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="style_contact.css">
+    <!-- <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN" crossorigin="anonymous"> -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link rel="stylesheet" type = "text/css" href="{{url_for('static',filename='styles/style_contact.css')}}" >
+    <link rel="stylesheet" type = "text/css" href="{{url_for('static',filename='styles/style_temp.css')}}" >
+    
+  </head>
+</head>
+<body>
+    <div class="container">
+        <div class="nav">
+            <div class="logo"><b>TrustShield</b></div>
+            
+        </div>
+        <div class="nav_element">
+            <a href="{{url_for('home')}}"><p>Home</p></a>
+            <a href="about.html"><p>About Us</p></a>
+            <a href="contact.html"><p>Contact</p></a>
+        </div>
+        
+        <div class="welcome">
+            <h1>GET IN TOUCH</h1>
+            <p> This is a web application that helps users to identify whether the perticular newes is fake or real.  If you are facing any issue related to this then please contact us and share your issues.</p>
+            
+        </div>
+       
+        <div class="container">
+            <form onsubmit="users_query()">
+            <div class="row">
+              <div class="col-25">
+                <label for="fname">Name</label>
+              </div>
+              <div class="col-75">
+                <input type="text" id="name" name="firstname" placeholder="Your name..">
+              </div>
+            </div>
+            <div class="row">
+              <div class="col-25">
+                <label for="email">Email</label>
+              </div>
+              <div class="col-75">
+                <input type="text" id="email" name="lastname" placeholder="Your Email">
+              </div>
+            </div>
+            <div class="row">
+              <div class="col-25">
+                <label for="subject">Subject</label>
+              </div>
+              <div class="col-75">
+                <input type="text" id="subject" name="lastname" placeholder="Subject">
+              </div>
+            
+            </div>
+            <div class="row">
+              <div class="col-25">
+                <label for="subject">Your Message</label>
+              </div>
+              <div class="col-75">
+                <textarea id="your_message" name="subject" placeholder="Write something.." style="height:200px"></textarea>
+              </div>
+            </div>
+            <br>
+            <div class="row">
+              <input onclick="users_query()" type="submit" value="Submit">
+            </div>
+            </form>
+          </div>
+          <div class="contact_details">
+            <h1><a href="" class="fa fa-facebook"></a></h1>
+            <h1><a href="" class="fa fa-instagram"></a></h1>
+            <h1><a href="" class="fa fa-phone"></a></h1>
+            <h1><a href="" class="fa fa-envelope"></a></h1>
+          </div>
+
+
+          <script>
+            function users_query(){
+                var name = document.getElementById("name").value;
+                var email = document.getElementById("email").value;
+                var subject = document.getElementById("subject").value;
+                var your_message = document.getElementById("your_message").value;
+
+            document.write("Name : " + name); 
+            document.write("<br>");
+            document.write("Email : " + email); 
+            document.write("<br>");
+            document.write("Subject of query : " + subject); 
+            document.write("<br>");
+            document.write("Users Message : " + your_message);
+            }
+
+           
+          </script>
+          
+</body>
+</html>
+<!-- Tridib khute -->
